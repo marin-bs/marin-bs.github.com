@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8">
+		<title>Je-Taime-Rose-Linh</title>
+        <link rel="stylesheet" href="acceuil.css">
+	</head>
+    <body>
+        <header>
+            <div>
+                <h1>Bienvenu sur mon pitit site pour mon namoureuse</h1>
+                <h6>♥ merci d'avoir accepté de venir ♥</h6>
+            </div>
+            <main>
+                <div>
+                    <p>Voila nous y est !<br>On est le 14 février et tu viens enfin de découvrir ce que je te préparais.
+                        Ca fait 7 mois et 9 jours que nous formons un couple et je suis très heureux d'en être déjà à
+                        la avec toi.<br>Viens la fameuse question hihi ♥ ♥ ♥
+                    </p>
+                </div>
+                <div class="bouton">
+                    <h3>Est-ce que toi Rose-Linh Guilbert tu veux être ma valentine ?</h3>
+                    <button class="oui" onclick="window.location.href = './oui.html'">OUI JE VEUX !!!</button>
+                    <button class="non" onclick="window.location.href = './non.html'">NON BAHHHHHH LA WONTE...</button>
+                </div>
+            </main>
+        </header>
+        <script>
+            const boutonNon = document.querySelector(".non");
+            function deplaceBouton() {
+                const largeurFenetre = 320;
+                const hauteurFenetre = 200;
+                const largeurBouton = boutonNon.offsetWidth;
+                const hauteurBouton = boutonNon.offsetHeight;
+                const x = Math.random() * (largeurFenetre - largeurBouton );
+                const y = Math.random() * (hauteurFenetre - hauteurBouton );
+                boutonNon.style.position = "fixed";
+                boutonNon.style.left = x + "px";
+                boutonNon.style.top = y + "px";
+            }
+            boutonNon.addEventListener("mouseenter", deplaceBouton);
+        </script>
+    </body>
+</html>

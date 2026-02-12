@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8">
+		<title>OMG-T-AS-DIS-OUI</title>
+		<style>
+			body {
+				margin: 0;
+				min-height: 100vh;
+				background-image: url("nuit.jpg");
+				background-size: cover;
+				background-position: center;
+				background-repeat: no-repeat;
+				display: flex;
+				justify-content: center;
+				align-items: center;
+				font-family: "Segoe UI", Arial, sans-serif;
+				color: #ffe6f0;
+			}
+			.main-card {
+				background: rgba(255, 182, 193, 0.18);
+				backdrop-filter: blur(6px);
+				border-radius: 30px;
+				padding: 40px;
+				width: 90%;
+				max-width: 700px;
+				text-align: center;
+			}
+
+			h1 {
+				font-size: 34px;
+				margin-bottom: 20px;
+			}
+			p {
+				font-size: 18px;
+				line-height: 1.7;
+			}
+
+			button {
+				margin-top: 25px;
+				background: linear-gradient(135deg, #ff9ecb, #ffb6c1);
+				border: none;
+				padding: 14px 28px;
+				border-radius: 30px;
+				font-size: 30px;
+				font-weight: bold;
+				color: #6b2140;
+				cursor: pointer;
+				box-shadow: 0 8px 20px rgba(255,120,180,0.4);
+				transition: transform 0.25s ease;
+			}
+
+			button:hover {
+				transform: scale(1.07);
+			}
+			
+			.video-container {
+				margin-top: 30px;
+				display: none;
+			}
+
+			.video-container video {
+				width: 100%;
+				max-width: 560px;
+				border-radius: 20px;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="main-card">
+			<h1>T'as dis oui bfejifhuz 💗</h1>
+			<p>
+				Je suis tellement heureux d'être ton valentin tu peux pas imaginer !! Me dire que moi Marin Bosc j'ai cette bombe comme copine wwaaaw.
+				Bon je suis pas trop doué pour mais voila, je te laisse découvrir ta deuxieme surprise (et y'en a d'autres qui t'attendent bien sagement)
+			</p>
+			<button id="surprise">J'ai encore quelque chose pour toi 💗</button>
+			<div class="video-container" id="videoBox">
+				<video controls>
+					<source src="jetaime.mp4">
+				</video>
+			</div>
+		</div>
+		<script>
+			document.getElementById("surprise").addEventListener("click", () => {
+				document.getElementById("videoBox").style.display = "block";
+				document.getElementById("surprise").style.display = "none";
+			})
+		</script>
+	</body>
+</html>

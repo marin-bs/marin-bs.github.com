@@ -1,0 +1,20 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background-image: url("magrossetete.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #6b2140;
+    overflow-x: hidden;
+    overflow-y: hidden;
+
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    
+}
